@@ -1,0 +1,182 @@
+/* ---------------- RESET ---------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* ---------------- BACKGROUND ---------------- */
+body {
+  min-height: 100vh;
+  background: linear-gradient(-45deg, #ff6b6b, #556270, #4ecdc4, #1a1a2e);
+  background-size: 400% 400%;
+  animation: gradientBG 10s ease infinite;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ---------------- NAVBAR ---------------- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: rgba(0,0,0,0.6);
+  color: white;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #4ecdc4;
+}
+
+/* ---------------- CONTACT BOX ---------------- */
+.contact-container {
+  max-width: 500px;
+  width: 90%;
+  margin: 60px auto;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 15px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+  color: white;
+  text-align: center;
+}
+
+.contact-container h2 {
+  margin-bottom: 20px;
+}
+
+/* ---------------- INPUTS ---------------- */
+.contact-container input,
+.contact-container textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+}
+
+/* ---------------- BUTTON ---------------- */
+.contact-container button {
+  width: 100%;
+  padding: 12px;
+  background: #4ecdc4;
+  color: black;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-container button:hover {
+  background: #38b2ac;
+  transform: scale(1.03);
+}
+
+/* ---------------- FOOTER ---------------- */
+footer {
+  margin-top: 60px;
+  padding: 30px 20px;
+  background: rgba(0,0,0,0.6);
+  color: white;
+  text-align: center;
+  backdrop-filter: blur(8px);
+}
+
+.socials {
+  margin: 15px 0;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  font-size: 22px;
+  flex-wrap: wrap;
+}
+
+.socials i {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.socials i:hover {
+  color: #4ecdc4;
+  transform: scale(1.2);
+}
+
+/* ---------------- RESPONSIVE DESIGN ---------------- */
+
+/* Tablet */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 15px 20px;
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .nav-links {
+    justify-content: center;
+  }
+
+  .contact-container {
+    margin: 40px auto;
+    padding: 20px;
+  }
+
+  footer {
+    padding: 25px 15px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .logo {
+    font-size: 18px;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .contact-container {
+    width: 95%;
+    padding: 15px;
+  }
+
+  .socials {
+    font-size: 18px;
+  }
+
+  footer p {
+    font-size: 12px;
+  }
+}

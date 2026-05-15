@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FoodieHub</title>
+
+  <link rel="stylesheet" href="./CSS/style.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  />
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">🍽️ FoodieHub</div>
+
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#recipes">Recipes</a></li>
+      <li><a href="/page/contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Discover Delicious Recipes</h1>
+      <p>Search thousands of meals from around the world.</p>
+
+      <div class="search-box">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search for recipes..."
+          onkeypress="handleEnter(event)"
+        />
+
+        <button onclick="searchMeals()" aria-label="Search">
+          <i class="fas fa-search"></i>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recipes Section -->
+  <section id="recipes">
+    <h2 class="section-title">Popular Recipes</h2>
+    <div id="mealContainer" class="meal-container"></div>
+  </section>
+
+  <!-- Modal -->
+  <div id="mealModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <div id="mealDetails"></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer id="footer">
+    <h3>FoodieHub</h3>
+    <p>Built with HTML, CSS, JavaScript and TheMealDB API.</p>
+
+    <div class="socials">
+      <i class="fab fa-github"></i>
+      <i class="fab fa-linkedin"></i>
+      <i class="fab fa-instagram"></i>
+    </div>
+
+    <p class="copyright">© 2026 FoodieHub. All rights reserved.</p>
+  </footer>
+
+  <script src="./JS/index.js"></script>
+
+</body>
+</html>

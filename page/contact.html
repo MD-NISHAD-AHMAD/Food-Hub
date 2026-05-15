@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - FoodieHub</title>
+
+  <link rel="stylesheet" href="../CSS/contact.css">
+
+  
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <div class="logo">🍽️ FoodieHub</div>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="#">Recipes</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="contact-container">
+    <h2>Contact Us</h2>
+
+    <form onsubmit="sendMessage(event)">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+
+  <!-- Footer -->
+  <footer id="footer">
+    <h3>FoodieHub</h3>
+    <p>Built with HTML, CSS, JavaScript and TheMealDB API.</p>
+
+    <div class="socials">
+      <i class="fab fa-github"></i>
+      <i class="fab fa-linkedin"></i>
+      <i class="fab fa-instagram"></i>
+    </div>
+
+    <p class="copyright">© 2026 FoodieHub. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function sendMessage(event) {
+      event.preventDefault();
+      alert("Message sent successfully! हम जल्द contact करेंगे 👍");
+    }
+  </script>
+
+</body>
+</html>
